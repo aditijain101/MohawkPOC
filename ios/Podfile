@@ -32,4 +32,7 @@ target 'MohawkPOC' do
       # :ccache_enabled => true
     )
   end
+  target 'MohawakPOC' do
+    inherit! :complete
+  end
 end
